@@ -1,0 +1,35 @@
+# --- Environment / secrets ---
+.env
+.session_secret
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+.venv/
+*.egg-info/
+build/
+dist/
+
+# --- Generated / runtime data ---
+data/
+vectorstore/
+chat_history/
+output_audio/
+temp_audio/
+
+# --- IDE / OS ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# --- Streamlit ---
+.streamlit/secrets.toml
+
+# --- Logs ---
+*.log
